@@ -4,6 +4,7 @@ import { Github, ExternalLink } from "lucide-react";
 // import tradeproImage from "../../../public/images/dfvbkd.png"
 // import tradeproImage from "../../../public/images/dfvbkd.png"
 // import tradeproImage from "../../../public/images/dfvbkd.png"
+import storage from "../../../public/images/storage.png"
 // import { E-commerce , Ai , ooo , oooo ,oooo } from "../../../public/images"
 import ai from '../../../public/images/ai.png'
 import { Reveal, FadeInStagger, FadeInItem } from "@/components/animations/Reveal";
@@ -13,20 +14,20 @@ const ProjectsSection = () => {
 
     const Projects = [
         {
-            title: "Full-Functionality E-Commerce with Admin Panel",
+            title: "Full Functionality E-Commerce with Admin Panel",
             description: "",
             image: "",
-            technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "Strip" , "API" , "Sentry" ,],
-            github: "https://github.com/webcoding44/Full-Functionality-E-Commerce",
-            live: "https://full-functionality-e-commerce.vercel.app/",
+            technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Nest.js", "Strip" , "API" , "Sentry" , "Neon Object Storage" , "Drizzle ORM" , "Neon Database"],
+            github: "https://github.com/webcoding44/Full-Stack-E-Commerce-Platform-with-Admin-Dashboard",
+            live: "",
         },
                 {
             title: "Full-Functionality Chat-Application",
             description: "",
             image: "",
             technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Nest.js", "Postgres", "JWT"],
-            github: "https://github.com/YashPalav-26/Ledger",
-            live: "https://ledger-notesmanager.vercel.app/",
+            github: "",
+            live: "",
         },
                 {
             title: "ArchFlow-AI",
@@ -37,20 +38,21 @@ const ProjectsSection = () => {
             live: "https://arch-flow-ai-theta.vercel.app/",
         },
         {
-            title: "Google Drive Storage Management",
-            description: "ApexScript is a sleek, user-friendly code editor using HTML, CSS, React, and Tailwind CSS. Designed for all skill levels, it offers a clean interface and powerful features to enhance your coding experience across multiple languages, ensuring a seamless workflow.",
-            image: "",
-            technologies: ["Next.js", "Typescript", "Tailwind CSS", "...." , "......"],
-            github: "https://github.com/YashPalav-26/ApexScript-CodeEditor",
-            live: "https://yash-apexscript.vercel.app",
+            title: "Cloud-Storage & File-Management",
+            description: "CloudNest is a modern file-management dashboard for storing and previewing images, videos, audio, and documents. Uploads go straight to S3-compatible object storage, and Neon Postgres keeps metadata, categories, and storage analytics in sync.\n" +
+                "\n",
+            image: storage,
+            technologies: ["Next.js", "Typescript", "Tailwind CSS", "Neon" , "Object-Storage" , "Authentication" , "Drizzle ORM"],
+            github: "https://github.com/webcoding44/Cloud-Storage-File-Management",
+            live: "https://cloud-storage-file-management.vercel.app/",
         },
         {
-            title: "Cryptocurrency Dashboard",
-            description: "TradePro is a feature-rich, simulated trading platform designed to provide users with a realistic yet risk-free environment to practice trading strategies, monitor market data, and manage virtual portfolios.",
+            title: "MarketPulse – Crypto Market Intelligence Dashboard",
+            description: "",
             image: "",
-            technologies: ["Next.js", "TypeScript", "Neon", "Better Auth", "API"],
-            github: "https://github.com/YashPalav-26/TradePro",
-            live: "https://yash-tradepro.vercel.app/",
+            technologies: ["Next.js", "TypeScript", "Neon", "Better Auth", "Drizzle ORM" , "coingAPI" , "finnhubAPI"],
+            github: "https://github.com/webcoding44/Marketpulse-Crypto-Dashboard",
+            live: "",
         },
     ];
 
