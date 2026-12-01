@@ -1,11 +1,6 @@
 import { Github, ExternalLink } from "lucide-react";
-// import ledgerProjectImage from "../../../public/images/book.png";
-// import apexscriptImage from "../../../public/images/dashboard-preview.png";
-// import tradeproImage from "../../../public/images/dfvbkd.png"
-// import tradeproImage from "../../../public/images/dfvbkd.png"
-// import tradeproImage from "../../../public/images/dfvbkd.png"
+import markit from "../../../public/images/marketpulse.png"
 import storage from "../../../public/images/storage.png"
-// import { E-commerce , Ai , ooo , oooo ,oooo } from "../../../public/images"
 import ai from '../../../public/images/ai.png'
 import { Reveal, FadeInStagger, FadeInItem } from "@/components/animations/Reveal";
 
@@ -48,11 +43,11 @@ const ProjectsSection = () => {
         },
         {
             title: "MarketPulse – Crypto Market Intelligence Dashboard",
-            description: "",
-            image: "",
+            description: "MarketPulse is a modern crypto market dashboard built with Next.js and Tailwind CSS, powered by the CoinGecko API. It features a fully dynamic interface with global market stats, top coins with sparkline trends, interactive charts with multiple timeframes, market composition insights, and dedicated sections for DeFi, NFTs, exchanges, derivatives, and real-world assets. The design focuses on a clean dark UI, responsiveness, and a smooth user experience.",
+            image: markit,
             technologies: ["Next.js", "TypeScript", "Neon", "Better Auth", "Drizzle ORM" , "coingAPI" , "finnhubAPI"],
             github: "https://github.com/webcoding44/Marketpulse-Crypto-Dashboard",
-            live: "",
+            live: "https://marketpulse-crypto-dashboard.vercel.app/",
         },
     ];
 
