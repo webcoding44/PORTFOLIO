@@ -2,6 +2,7 @@ import { Github, ExternalLink } from "lucide-react";
 import markit from "../../../public/images/marketpulse.png"
 import storage from "../../../public/images/storage.png"
 import ai from '../../../public/images/ai.png'
+import lemona from '../../../public/images/lemona.png'
 import { Reveal, FadeInStagger, FadeInItem } from "@/components/animations/Reveal";
 
 const ProjectsSection = () => {
@@ -9,22 +10,14 @@ const ProjectsSection = () => {
 
     const Projects = [
         {
-            title: "Full Functionality E-Commerce with Admin Panel",
-            description: "",
-            image: "",
+            title: "Full-Featured E-Commerce Platform with Admin Dashboard",
+            description: "Lumora is a comprehensive e-commerce platform designed to deliver a complete online shopping experience. Customers can explore products, browse detailed product galleries, discover special offers and discounts, add items to their cart, and place orders seamlessly. The platform also features customer reviews and comments, allowing visitors to explore user feedback, while the admin dashboard provides centralized management of products, categories, customers, promotions, and orders.",
+            image: lemona,
             technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Nest.js", "Strip" , "API" , "Sentry" , "Neon Object Storage" , "Drizzle ORM" , "Neon Database"],
-            github: "https://github.com/webcoding44/Full-Stack-E-Commerce-Platform-with-Admin-Dashboard",
-            live: "",
+            github: "https://github.com/webcoding44/Full-Stack-E-Commerce-Platform-with-Admin-panel",
+            live: "https://full-stack-e-commerce-platform-with.vercel.app/",
         },
-                {
-            title: "Full-Functionality Chat-Application",
-            description: "",
-            image: "",
-            technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Nest.js", "Postgres", "JWT"],
-            github: "",
-            live: "",
-        },
-                {
+         {
             title: "ArchFlow-AI",
             description: "ArchFlow-AI is an agentic planning workspace for software teams. Submit a natural-language prompt — \"Design a scalable e-commerce backend\" — and an autonomous AI architect places nodes and edges onto a shared React Flow canvas in real time. Your team watches the system take shape live, jumps in to refine it together, and when the design is right, a second AI task converts the visual graph into a comprehensive, multi-page Markdown technical specification ready to download and share.",
             image: ai,
@@ -34,7 +27,7 @@ const ProjectsSection = () => {
         },
         {
             title: "Cloud-Storage & File-Management",
-            description: "CloudNest is a modern file-management dashboard for storing and previewing images, videos, audio, and documents. Uploads go straight to S3-compatible object storage, and Neon Postgres keeps metadata, categories, and storage analytics in sync.\n" +
+            description: "CloudNest is a personal cloud workspace that keeps all your files safe, organized, and easy to find. Upload photos, videos, music, and documents, and each one is automatically sorted into its own library. Preview your content, search and filter in seconds, and switch between grid and list views. A clear visual dashboard shows how much space you've used, what's taking it up, and how much remains, so your digital life never feels cluttered again." +
                 "\n",
             image: storage,
             technologies: ["Next.js", "Typescript", "Tailwind CSS", "Neon" , "Object-Storage" , "Authentication" , "Drizzle ORM"],
